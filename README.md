@@ -1,10 +1,10 @@
-# alt-tabr feedback
+# Shim feedback
 
-Bug reports and feature requests for alt-tabr, a native macOS window switcher written in Rust.
+Bug reports and feature requests for Shim, a native macOS window switcher written in Rust.
 
 ## Report a bug
 
-[Open a bug report](../../issues/new?template=bug.yml). The form asks for your macOS version, your Mac (Apple silicon or Intel), your alt-tabr version and the switcher style you use, so the bug can be reproduced.
+[Open a bug report](../../issues/new?template=bug.yml). The form asks for your macOS version, your Mac (Apple silicon or Intel), your shim version and the switcher style you use, so the bug can be reproduced.
 
 ## Request a feature
 
@@ -14,7 +14,7 @@ Otherwise, [open a feature request](../../issues/new?template=feature.yml).
 
 ## Not on GitHub?
 
-Email [alt-tabr@mohajeri.dev](mailto:alt-tabr@mohajeri.dev).
+Email [shim@mohajeri.dev](mailto:shim@mohajeri.dev).
 
 ## Please don't post
 
@@ -22,4 +22,4 @@ Your license key or anything else private. For license or refund questions, emai
 
 ---
 
-This repository holds feedback only. alt-tabr's source code isn't public.
+This repository holds feedback only. Shim's source code isn't public.
