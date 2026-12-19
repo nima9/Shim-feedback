@@ -14,7 +14,7 @@ Otherwise, [open a feature request](../../issues/new?template=feature.yml).
 
 ## Not on GitHub?
 
-Email [shim@mohajeri.dev](mailto:shim@mohajeri.dev).
+Email [nima@useshim.app](mailto:nima@useshim.app).
 
 ## Please don't post
 
