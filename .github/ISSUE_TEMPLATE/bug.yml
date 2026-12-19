@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in alt-tabr doesn't work as it should.
+description: Something in Shim doesn't work as it should.
 labels: [bug]
 body:
   - type: markdown
@@ -20,9 +20,9 @@ body:
   - type: input
     id: app-version
     attributes:
-      label: alt-tabr version
-      description: alt-tabr menu → About alt-tabr.
-      placeholder: "0.1.0"
+      label: Shim version
+      description: Click Shim's menu bar icon; the version is at the bottom of the menu.
+      placeholder: "2.1.1"
     validations:
       required: true
   - type: input
